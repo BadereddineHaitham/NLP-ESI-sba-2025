@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# NLP artifacts
+tokenizers/
+vectorizers/
+checkpoints/
+outputs/
+runs/
+logs/
+models/
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.h5
+*.onnx
+
+# Large datasets
+data/
+datasets/
+*.csv
+*.tsv
+*.txt
+*.json
+
+# HuggingFace cache
+.cache/
+transformers_cache/
+huggingface/
+
+# IDE / OS
+.vscode/
+.idea/
+*.code-workspace
+Thumbs.db
+desktop.ini
+.DS_Store
